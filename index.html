@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<title>Rekentrucjes</title>
+<meta name="claude:search" content="Rekenspel in het Nederlands, Spaans en Catalaans voor kinderen: hoofdrekenen met getallenlijn, weegschaal, puntjesrechthoek, breukencirkels, klok, geld, liters, meters en kilo's, blokjes in 3D en puzzels. Je kiest een onderwerp in een mozaïek van felle vlakken, sleept aan het beeld en maakt steeds nieuwe vragen met hints. In de toets maak je een vaste reeks vragen, met punten en een overzicht per deelnemer. Ook bekend als rekenoefeningen, tafels oefenen, mental math trainer.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="stijl.css">
+</head>
+<body>
+
+<main id="menu">
+  <div class="tegel titel"><h1 id="titel">Reken&shy;trucjes</h1><p id="score" aria-live="polite"></p><div id="taal" class="wissel" role="group" aria-label="Taal"></div></div>
+</main>
+
+<main id="toets" hidden>
+  <header><button id="toetsterug" class="terug"><svg viewBox="0 0 24 24"><path d="M15 4 7 12l8 8"/></svg><span data-z>Terug</span></button></header>
+  <section id="blad"></section>
+</main>
+
+<main id="spel" hidden>
+  <header>
+    <button id="terug" class="terug" aria-label="Terug naar het menu"><svg viewBox="0 0 24 24"><path d="M15 4 7 12l8 8"/></svg><span id="naam"></span></button>
+    <div id="stand" class="wissel" role="group" aria-label="Ontdek of vragen"></div>
+    <div id="tussen" aria-live="polite" hidden></div>
+    <div id="rechts" hidden><span id="wie"></span><button id="sluit" class="knop" aria-label="Sluiten"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg><span data-z>Sluiten</span></button></div>
+    <div id="niveau" class="wissel" role="group" aria-label="Niveau"></div>
+  </header>
+  <nav id="lijst" class="lijst"></nav>
+  <div id="vraag" aria-live="polite"><p id="uitleg"></p><div id="opgave"></div></div>
+  <div id="doek">
+    <div id="balk" class="wissel" role="group" aria-label="Kies"></div>
+    <div id="som" class="som"></div>
+    <div id="vlak"><canvas id="cv" aria-label="Beeld bij de vraag. Sleep of tik."></canvas></div>
+  </div>
+  <section id="kant">
+    <div id="hints" aria-live="polite"></div>
+    <div id="invoer"></div>
+    <div id="acties">
+      <button id="hint" class="knop"><svg viewBox="0 0 24 24"><path d="M9 17c0-2-3-3.600-3-7.500a6 6 0 0 1 12 0C18 13.400 15 15 15 17ZM10 21h4"/></svg><span data-z>Trucje</span></button>
+      <button id="nieuw" class="knop"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.500-5.800M20 3v5h-5"/></svg><span data-z>Nieuw</span></button>
+      <button id="random" class="knop"><svg viewBox="0 0 24 24"><path d="M3 7h3.500c5 0 5 10 10 10H21M3 17h3.500c1.500 0 2.500-.9 3.300-2.100M13.300 9.100C14.100 7.900 15 7 16.500 7H21M18 4l3 3-3 3M18 14l3 3-3 3"/></svg><span data-z>Random</span></button>
+      <button id="over" class="knop" hidden><svg viewBox="0 0 24 24"><path d="M5 5l8 7-8 7ZM18 5v14"/></svg><span data-z>Sla over</span></button>
+      <button id="klaar" class="knop">Check</button>
+    </div>
+  </section>
+</main>
+
+<script src="js/taal.js"></script>
+<script src="js/basis.js"></script>
+<script src="js/beelden.js"></script>
+<script src="js/ruimte.js"></script>
+<script src="js/maten.js"></script>
+<script src="js/onderwerpen.js"></script>
+<script src="js/toets.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

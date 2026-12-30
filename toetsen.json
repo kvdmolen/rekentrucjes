@@ -1,0 +1,16 @@
+[
+  {
+    "id": "grote-toets",
+    "naam": "Grote toets",
+    "onderdelen": [
+      { "onderwerp": "plus", "soorten": "alle", "aantal": 3 },
+      { "onderwerp": "weeg", "soorten": "alle", "aantal": 3 },
+      { "onderwerp": "keer", "soorten": "alle", "aantal": 3 },
+      { "onderwerp": "deel", "soorten": "alle", "aantal": 3 },
+      { "onderwerp": "klok", "soorten": "alle", "aantal": 3 },
+      { "onderwerp": "geld", "soorten": "alle", "aantal": 3 },
+      { "onderwerp": "kubus", "soorten": "alle", "aantal": 3 },
+      { "onderwerp": "puzzel", "soorten": "alle", "aantal": 3 }
+    ]
+  }
+]
