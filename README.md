@@ -1,21 +1,13 @@
 # Rekentrucjes
 
+**Spelen: [rekentrucjes.nl](https://rekentrucjes.nl)**
+
 Een reken-app voor kinderen, met weinig tekst en veel beeld. Je sleept, draait en telt, en ontdekt zo de trucjes achter het hoofdrekenen.
 
 - **Ontdek:** vrij spelen met een trucje, zoals een getallenlijn, een klok of een weegschaal.
 - **Vragen:** steeds nieuwe vragen op drie niveaus, met hulp als je vastloopt.
 - **Toets:** een vaste reeks vragen met punten. Je kunt stoppen en later verdergaan.
 - **Talen:** Nederlands, Spaans en Catalaans.
-
-## Starten
-
-Er is geen installatie of build nodig, alleen een webserver:
-
-```bash
-python3 -m http.server 8000
-```
-
-Open daarna http://localhost:8000.
 
 ## Aanpassen
 
@@ -36,3 +28,13 @@ node test/controle.js
 ```
 
 Met `es` of `ca` erachter controleert het de Spaanse of Catalaanse versie.
+
+## Zelf draaien
+
+Er is geen installatie of build nodig, alleen een webserver zoals [Caddy](https://caddyserver.com). In de map van dit project:
+
+```bash
+caddy file-server
+```
+
+Open daarna http://localhost. Is poort 80 bezet, kies dan een andere, bijvoorbeeld `caddy file-server --listen :8000`.
